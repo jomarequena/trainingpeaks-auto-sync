@@ -256,5 +256,11 @@
     "title": "Rodaje corto regenerativo — semana 5",
     "sport": "Run",
     "synced_at": "2026-11-29T13:53:20.737874"
+  },
+  "2026-12-01": {
+    "workout_id": "4086152710",
+    "title": "Fartlek 6 x 1 min — semana 5",
+    "sport": "Run",
+    "synced_at": "2026-11-30T16:25:02.574322"
   }
 }
