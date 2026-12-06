@@ -1319,10 +1319,10 @@
   {
     "date": "2026-12-08",
     "sport": "Run",
-    "title": "Fartlek 10 x 1 min — semana 6",
-    "duration_minutes": 40,
-    "tss": 25,
-    "description": "40 min exactos: 7 min calentamiento + 6 min trote fácil + 20 min de bloques (10 x (1 min vivo + 1 min muy suave), incluyendo la recuperación tras el último tramo) + 7 min vuelta a la calma = 40 min. Ritmo guía para los tramos vivos: 6:15-6:30 min/km; es una progresión orientativa hacia el objetivo de 4:59 min/km, no una obligación. Usa ese rango solo si el último test y la sensación (RPE 6-7/10) lo respaldan; si no, repite el ritmo actual calibrado y no fuerces.",
+    "title": "Fartlek 6 x 1 min — semana 6",
+    "duration_minutes": 35,
+    "tss": 22,
+    "description": "35 min exactos: 7 min calentamiento + 9 min trote fácil + 12 min de bloques (6 x (1 min vivo + 1 min muy suave), incluyendo la recuperación tras el último tramo) + 7 min vuelta a la calma = 35 min. Ritmo guía para los tramos vivos: 6:30-6:45 min/km; es una progresión orientativa hacia el objetivo de 4:59 min/km, no una obligación. Ajustada tras 10 días sin correr: se repite la carga de la semana 5. Usa ese rango solo si el último test y la sensación (RPE 6-7/10) lo respaldan; si no, repite el ritmo actual calibrado y no fuerces.",
     "structure": {
       "primaryIntensityMetric": "percentOfThresholdPace",
       "steps": [
@@ -1334,140 +1334,84 @@
           "intensityClass": "warmUp"
         },
         {
-          "name": "Bloque vivo 1/10",
+          "name": "Bloque vivo 1/6",
           "duration_seconds": 60,
-          "intensity_min": 92,
-          "intensity_max": 102,
+          "intensity_min": 90,
+          "intensity_max": 100,
           "intensityClass": "active"
         },
         {
-          "name": "Recuperación 1/10",
+          "name": "Recuperación 1/6",
           "duration_seconds": 60,
           "intensity_min": 55,
           "intensity_max": 70,
           "intensityClass": "rest"
         },
         {
-          "name": "Bloque vivo 2/10",
+          "name": "Bloque vivo 2/6",
           "duration_seconds": 60,
-          "intensity_min": 92,
-          "intensity_max": 102,
+          "intensity_min": 90,
+          "intensity_max": 100,
           "intensityClass": "active"
         },
         {
-          "name": "Recuperación 2/10",
+          "name": "Recuperación 2/6",
           "duration_seconds": 60,
           "intensity_min": 55,
           "intensity_max": 70,
           "intensityClass": "rest"
         },
         {
-          "name": "Bloque vivo 3/10",
+          "name": "Bloque vivo 3/6",
           "duration_seconds": 60,
-          "intensity_min": 92,
-          "intensity_max": 102,
+          "intensity_min": 90,
+          "intensity_max": 100,
           "intensityClass": "active"
         },
         {
-          "name": "Recuperación 3/10",
+          "name": "Recuperación 3/6",
           "duration_seconds": 60,
           "intensity_min": 55,
           "intensity_max": 70,
           "intensityClass": "rest"
         },
         {
-          "name": "Bloque vivo 4/10",
+          "name": "Bloque vivo 4/6",
           "duration_seconds": 60,
-          "intensity_min": 92,
-          "intensity_max": 102,
+          "intensity_min": 90,
+          "intensity_max": 100,
           "intensityClass": "active"
         },
         {
-          "name": "Recuperación 4/10",
+          "name": "Recuperación 4/6",
           "duration_seconds": 60,
           "intensity_min": 55,
           "intensity_max": 70,
           "intensityClass": "rest"
         },
         {
-          "name": "Bloque vivo 5/10",
+          "name": "Bloque vivo 5/6",
           "duration_seconds": 60,
-          "intensity_min": 92,
-          "intensity_max": 102,
+          "intensity_min": 90,
+          "intensity_max": 100,
           "intensityClass": "active"
         },
         {
-          "name": "Recuperación 5/10",
+          "name": "Recuperación 5/6",
           "duration_seconds": 60,
           "intensity_min": 55,
           "intensity_max": 70,
           "intensityClass": "rest"
         },
         {
-          "name": "Bloque vivo 6/10",
+          "name": "Bloque vivo 6/6",
           "duration_seconds": 60,
-          "intensity_min": 92,
-          "intensity_max": 102,
+          "intensity_min": 90,
+          "intensity_max": 100,
           "intensityClass": "active"
         },
         {
-          "name": "Recuperación 6/10",
-          "duration_seconds": 60,
-          "intensity_min": 55,
-          "intensity_max": 70,
-          "intensityClass": "rest"
-        },
-        {
-          "name": "Bloque vivo 7/10",
-          "duration_seconds": 60,
-          "intensity_min": 92,
-          "intensity_max": 102,
-          "intensityClass": "active"
-        },
-        {
-          "name": "Recuperación 7/10",
-          "duration_seconds": 60,
-          "intensity_min": 55,
-          "intensity_max": 70,
-          "intensityClass": "rest"
-        },
-        {
-          "name": "Bloque vivo 8/10",
-          "duration_seconds": 60,
-          "intensity_min": 92,
-          "intensity_max": 102,
-          "intensityClass": "active"
-        },
-        {
-          "name": "Recuperación 8/10",
-          "duration_seconds": 60,
-          "intensity_min": 55,
-          "intensity_max": 70,
-          "intensityClass": "rest"
-        },
-        {
-          "name": "Bloque vivo 9/10",
-          "duration_seconds": 60,
-          "intensity_min": 92,
-          "intensity_max": 102,
-          "intensityClass": "active"
-        },
-        {
-          "name": "Recuperación 9/10",
-          "duration_seconds": 60,
-          "intensity_min": 55,
-          "intensity_max": 70,
-          "intensityClass": "rest"
-        },
-        {
-          "name": "Bloque vivo 10/10",
-          "duration_seconds": 60,
-          "intensity_min": 92,
-          "intensity_max": 102,
-          "intensityClass": "active"
-        },
-        {
-          "name": "Recuperación 10/10",
+          "name": "Recuperación 6/6",
           "duration_seconds": 60,
           "intensity_min": 55,
           "intensity_max": 70,
@@ -1475,7 +1419,7 @@
         },
         {
           "name": "Trote fácil previo a la vuelta a la calma",
-          "duration_seconds": 360,
+          "duration_seconds": 540,
           "intensity_min": 70,
           "intensity_max": 85,
           "intensityClass": "active"
@@ -1494,15 +1438,15 @@
     "date": "2026-12-09",
     "sport": "Bike",
     "title": "Bicicleta fácil — semana 6",
-    "duration_minutes": 45,
-    "tss": 20,
-    "description": "Bicicleta fácil Z1, conversación completa, sin intervalos ni esfuerzos; debe dejar las piernas frescas para correr. 45 min.",
+    "duration_minutes": 50,
+    "tss": 22,
+    "description": "Bicicleta fácil Z1, conversación completa, sin intervalos ni esfuerzos; debe dejar las piernas frescas para correr. 50 min (+5 min para compensar la semana sin correr, sin impacto).",
     "structure": {
       "primaryIntensityMetric": "percentOfFtp",
       "steps": [
         {
           "name": "Bicicleta fácil Z1",
-          "duration_seconds": 2700,
+          "duration_seconds": 3000,
           "intensity_min": 45,
           "intensity_max": 60,
           "intensityClass": "active"
@@ -1604,9 +1548,9 @@
     "date": "2026-12-12",
     "sport": "Run",
     "title": "Fondo fácil progresivo — semana 6",
-    "duration_minutes": 50,
-    "tss": 36,
-    "description": "50 min exactos: 5 min de calentamiento + 40 min fáciles + 5 min de vuelta a la calma = 50 min. Todo a esfuerzo conversacional. Ritmo fácil orientativo 7:10-8:10 min/km, guiado por el test y RPE 2-3/10; no aceleres para cumplirlo.",
+    "duration_minutes": 45,
+    "tss": 32,
+    "description": "45 min exactos: 5 min de calentamiento + 35 min fáciles + 5 min de vuelta a la calma = 45 min. Ajustada tras 10 días sin correr: se repite la carga de la semana 5. Todo a esfuerzo conversacional. Ritmo fácil orientativo 7:10-8:10 min/km, guiado por el test y RPE 2-3/10; no aceleres para cumplirlo.",
     "structure": {
       "primaryIntensityMetric": "percentOfThresholdPace",
       "steps": [
@@ -1619,7 +1563,7 @@
         },
         {
           "name": "Carrera fácil conversacional",
-          "duration_seconds": 2400,
+          "duration_seconds": 2100,
           "intensity_min": 70,
           "intensity_max": 85,
           "intensityClass": "active"
@@ -1956,9 +1900,9 @@
     "date": "2026-12-19",
     "sport": "Run",
     "title": "Fondo fácil progresivo — semana 7",
-    "duration_minutes": 60,
-    "tss": 43,
-    "description": "60 min exactos: 5 min de calentamiento + 40 min fáciles + 10 min progresivos + 5 min de vuelta a la calma = 60 min. El final progresivo es opcional, solo si te encuentras fresco. Ritmo fácil orientativo 7:10-8:10 min/km, guiado por el test y RPE 2-3/10; no aceleres para cumplirlo.",
+    "duration_minutes": 55,
+    "tss": 40,
+    "description": "55 min exactos: 5 min de calentamiento + 35 min fáciles + 10 min progresivos + 5 min de vuelta a la calma = 55 min. El final progresivo es opcional, solo si te encuentras fresco. Ritmo fácil orientativo 7:10-8:10 min/km, guiado por el test y RPE 2-3/10; no aceleres para cumplirlo.",
     "structure": {
       "primaryIntensityMetric": "percentOfThresholdPace",
       "steps": [
@@ -1971,7 +1915,7 @@
         },
         {
           "name": "Carrera fácil conversacional",
-          "duration_seconds": 2400,
+          "duration_seconds": 2100,
           "intensity_min": 70,
           "intensity_max": 85,
           "intensityClass": "active"
