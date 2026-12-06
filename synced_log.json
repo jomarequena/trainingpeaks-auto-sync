@@ -280,5 +280,11 @@
     "title": "Fondo fácil progresivo — semana 5",
     "sport": "Run",
     "synced_at": "2026-12-05T13:56:00.938673"
+  },
+  "2026-12-07": {
+    "workout_id": "4096159595",
+    "title": "Rodaje corto regenerativo — semana 6",
+    "sport": "Run",
+    "synced_at": "2026-12-06T14:05:16.563256"
   }
 }
