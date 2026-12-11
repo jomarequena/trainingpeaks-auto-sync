@@ -1547,10 +1547,10 @@
   {
     "date": "2026-12-12",
     "sport": "Run",
-    "title": "Fondo fácil progresivo — semana 6",
-    "duration_minutes": 45,
-    "tss": 32,
-    "description": "45 min exactos: 5 min de calentamiento + 35 min fáciles + 5 min de vuelta a la calma = 45 min. Ajustada tras 10 días sin correr: se repite la carga de la semana 5. Todo a esfuerzo conversacional. Ritmo fácil orientativo 7:10-8:10 min/km, guiado por el test y RPE 2-3/10; no aceleres para cumplirlo.",
+    "title": "Rodaje fácil de reentrada — semana 6",
+    "duration_minutes": 30,
+    "tss": 19,
+    "description": "30 min exactos: 5 min de calentamiento + 20 min fáciles + 5 min de vuelta a la calma = 30 min. Primera salida tras ~15 días sin correr: todo fácil, sin series. Ritmo fácil orientativo 7:00-8:00 min/km, guiado por RPE 2-3/10; no aceleres para cumplirlo. Corta si aparece dolor.",
     "structure": {
       "primaryIntensityMetric": "percentOfThresholdPace",
       "steps": [
@@ -1563,7 +1563,7 @@
         },
         {
           "name": "Carrera fácil conversacional",
-          "duration_seconds": 2100,
+          "duration_seconds": 1200,
           "intensity_min": 70,
           "intensity_max": 85,
           "intensityClass": "active"
@@ -1615,7 +1615,269 @@
   {
     "date": "2026-12-15",
     "sport": "Run",
-    "title": "Series en cuesta 10 x 30 s — semana 7",
+    "title": "Fartlek 6 x 1 min — semana 7",
+    "duration_minutes": 35,
+    "tss": 22,
+    "description": "35 min exactos: 7 min calentamiento + 9 min trote fácil + 12 min de bloques (6 x (1 min vivo + 1 min muy suave), incluyendo la recuperación tras el último tramo) + 7 min vuelta a la calma = 35 min. Ritmo guía para los tramos vivos: 6:30-6:45 min/km; es una progresión orientativa hacia el objetivo de 4:59 min/km, no una obligación. Reajuste tras ~15 días sin correr: se repite la carga prevista para la semana 6. Usa ese rango solo si el último test y la sensación (RPE 6-7/10) lo respaldan; si no, repite el ritmo actual calibrado y no fuerces.",
+    "structure": {
+      "primaryIntensityMetric": "percentOfThresholdPace",
+      "steps": [
+        {
+          "name": "Calentamiento fácil",
+          "duration_seconds": 420,
+          "intensity_min": 70,
+          "intensity_max": 85,
+          "intensityClass": "warmUp"
+        },
+        {
+          "name": "Bloque vivo 1/6",
+          "duration_seconds": 60,
+          "intensity_min": 90,
+          "intensity_max": 100,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Recuperación 1/6",
+          "duration_seconds": 60,
+          "intensity_min": 55,
+          "intensity_max": 70,
+          "intensityClass": "rest"
+        },
+        {
+          "name": "Bloque vivo 2/6",
+          "duration_seconds": 60,
+          "intensity_min": 90,
+          "intensity_max": 100,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Recuperación 2/6",
+          "duration_seconds": 60,
+          "intensity_min": 55,
+          "intensity_max": 70,
+          "intensityClass": "rest"
+        },
+        {
+          "name": "Bloque vivo 3/6",
+          "duration_seconds": 60,
+          "intensity_min": 90,
+          "intensity_max": 100,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Recuperación 3/6",
+          "duration_seconds": 60,
+          "intensity_min": 55,
+          "intensity_max": 70,
+          "intensityClass": "rest"
+        },
+        {
+          "name": "Bloque vivo 4/6",
+          "duration_seconds": 60,
+          "intensity_min": 90,
+          "intensity_max": 100,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Recuperación 4/6",
+          "duration_seconds": 60,
+          "intensity_min": 55,
+          "intensity_max": 70,
+          "intensityClass": "rest"
+        },
+        {
+          "name": "Bloque vivo 5/6",
+          "duration_seconds": 60,
+          "intensity_min": 90,
+          "intensity_max": 100,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Recuperación 5/6",
+          "duration_seconds": 60,
+          "intensity_min": 55,
+          "intensity_max": 70,
+          "intensityClass": "rest"
+        },
+        {
+          "name": "Bloque vivo 6/6",
+          "duration_seconds": 60,
+          "intensity_min": 90,
+          "intensity_max": 100,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Recuperación 6/6",
+          "duration_seconds": 60,
+          "intensity_min": 55,
+          "intensity_max": 70,
+          "intensityClass": "rest"
+        },
+        {
+          "name": "Trote fácil previo a la vuelta a la calma",
+          "duration_seconds": 540,
+          "intensity_min": 70,
+          "intensity_max": 85,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Vuelta a la calma fácil",
+          "duration_seconds": 420,
+          "intensity_min": 65,
+          "intensity_max": 80,
+          "intensityClass": "coolDown"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "sport": "Bike",
+    "title": "Bicicleta fácil — semana 7",
+    "duration_minutes": 45,
+    "tss": 20,
+    "description": "Bicicleta fácil Z1, conversación completa, sin intervalos ni esfuerzos; debe dejar las piernas frescas para correr. 45 min.",
+    "structure": {
+      "primaryIntensityMetric": "percentOfFtp",
+      "steps": [
+        {
+          "name": "Bicicleta fácil Z1",
+          "duration_seconds": 2700,
+          "intensity_min": 45,
+          "intensity_max": 60,
+          "intensityClass": "active"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "sport": "Run",
+    "title": "Rodaje aeróbico fácil + progresivos — semana 7",
+    "duration_minutes": 35,
+    "tss": 22,
+    "description": "35 min exactos: 5 min de calentamiento + 21 min fáciles + 4 x (20 s progresivo relajado + 40 s muy suave) + 5 min de vuelta a la calma = 35 min. Todo a esfuerzo conversacional. Ritmo fácil orientativo 7:00-8:00 min/km, guiado por el test y RPE 2-3/10; no aceleres para cumplirlo. Progresivos por sensación (RPE 6/10, sin sprint), solo para soltar zancada.",
+    "structure": {
+      "primaryIntensityMetric": "percentOfThresholdPace",
+      "steps": [
+        {
+          "name": "Calentamiento caminando",
+          "duration_seconds": 300,
+          "intensity_min": 40,
+          "intensity_max": 55,
+          "intensityClass": "warmUp"
+        },
+        {
+          "name": "Carrera fácil conversacional",
+          "duration_seconds": 1260,
+          "intensity_min": 70,
+          "intensity_max": 85,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Progresivo relajado 1/4",
+          "duration_seconds": 20,
+          "intensity_min": 100,
+          "intensity_max": 110,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Suave tras progresivo 1/4",
+          "duration_seconds": 40,
+          "intensity_min": 55,
+          "intensity_max": 70,
+          "intensityClass": "rest"
+        },
+        {
+          "name": "Progresivo relajado 2/4",
+          "duration_seconds": 20,
+          "intensity_min": 100,
+          "intensity_max": 110,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Suave tras progresivo 2/4",
+          "duration_seconds": 40,
+          "intensity_min": 55,
+          "intensity_max": 70,
+          "intensityClass": "rest"
+        },
+        {
+          "name": "Progresivo relajado 3/4",
+          "duration_seconds": 20,
+          "intensity_min": 100,
+          "intensity_max": 110,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Suave tras progresivo 3/4",
+          "duration_seconds": 40,
+          "intensity_min": 55,
+          "intensity_max": 70,
+          "intensityClass": "rest"
+        },
+        {
+          "name": "Progresivo relajado 4/4",
+          "duration_seconds": 20,
+          "intensity_min": 100,
+          "intensity_max": 110,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Suave tras progresivo 4/4",
+          "duration_seconds": 40,
+          "intensity_min": 55,
+          "intensity_max": 70,
+          "intensityClass": "rest"
+        },
+        {
+          "name": "Vuelta a la calma caminando",
+          "duration_seconds": 300,
+          "intensity_min": 40,
+          "intensity_max": 55,
+          "intensityClass": "coolDown"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "sport": "Run",
+    "title": "Fondo fácil progresivo — semana 7",
+    "duration_minutes": 45,
+    "tss": 32,
+    "description": "45 min exactos: 5 min de calentamiento + 35 min fáciles + 5 min de vuelta a la calma = 45 min. Reajuste tras ~15 días sin correr: se repite la carga prevista para la semana 6. Todo a esfuerzo conversacional. Ritmo fácil orientativo 7:10-8:10 min/km, guiado por el test y RPE 2-3/10; no aceleres para cumplirlo.",
+    "structure": {
+      "primaryIntensityMetric": "percentOfThresholdPace",
+      "steps": [
+        {
+          "name": "Calentamiento caminando",
+          "duration_seconds": 300,
+          "intensity_min": 40,
+          "intensity_max": 55,
+          "intensityClass": "warmUp"
+        },
+        {
+          "name": "Carrera fácil conversacional",
+          "duration_seconds": 2100,
+          "intensity_min": 70,
+          "intensity_max": 85,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Vuelta a la calma caminando",
+          "duration_seconds": 300,
+          "intensity_min": 40,
+          "intensity_max": 55,
+          "intensityClass": "coolDown"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "sport": "Run",
+    "title": "Series en cuesta 10 x 30 s — semana 8",
     "duration_minutes": 40,
     "tss": 25,
     "description": "40 min exactos: 7 min calentamiento + 6 min trote fácil + 20 min de bloques (10 x 30 s cuesta arriba + 90 s bajando muy suave tras cada repetición) + 7 min vuelta a la calma = 40 min. En cuesta no persigas min/km: céntrate en RPE 6-7/10 y técnica estable; reduce si se deteriora la forma.",
@@ -1787,191 +2049,6 @@
     }
   },
   {
-    "date": "2026-12-16",
-    "sport": "Bike",
-    "title": "Bicicleta fácil — semana 7",
-    "duration_minutes": 45,
-    "tss": 20,
-    "description": "Bicicleta fácil Z1, conversación completa, sin intervalos ni esfuerzos; debe dejar las piernas frescas para correr. 45 min.",
-    "structure": {
-      "primaryIntensityMetric": "percentOfFtp",
-      "steps": [
-        {
-          "name": "Bicicleta fácil Z1",
-          "duration_seconds": 2700,
-          "intensity_min": 45,
-          "intensity_max": 60,
-          "intensityClass": "active"
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-12-17",
-    "sport": "Run",
-    "title": "Rodaje aeróbico fácil + progresivos — semana 7",
-    "duration_minutes": 40,
-    "tss": 25,
-    "description": "40 min exactos: 5 min de calentamiento + 26 min fáciles + 4 x (20 s progresivo relajado + 40 s muy suave) + 5 min de vuelta a la calma = 40 min. Todo a esfuerzo conversacional. Ritmo fácil orientativo 7:00-8:00 min/km, guiado por el test y RPE 2-3/10; no aceleres para cumplirlo. Progresivos por sensación (RPE 6/10, sin sprint), solo para soltar zancada.",
-    "structure": {
-      "primaryIntensityMetric": "percentOfThresholdPace",
-      "steps": [
-        {
-          "name": "Calentamiento caminando",
-          "duration_seconds": 300,
-          "intensity_min": 40,
-          "intensity_max": 55,
-          "intensityClass": "warmUp"
-        },
-        {
-          "name": "Carrera fácil conversacional",
-          "duration_seconds": 1560,
-          "intensity_min": 70,
-          "intensity_max": 85,
-          "intensityClass": "active"
-        },
-        {
-          "name": "Progresivo relajado 1/4",
-          "duration_seconds": 20,
-          "intensity_min": 100,
-          "intensity_max": 110,
-          "intensityClass": "active"
-        },
-        {
-          "name": "Suave tras progresivo 1/4",
-          "duration_seconds": 40,
-          "intensity_min": 55,
-          "intensity_max": 70,
-          "intensityClass": "rest"
-        },
-        {
-          "name": "Progresivo relajado 2/4",
-          "duration_seconds": 20,
-          "intensity_min": 100,
-          "intensity_max": 110,
-          "intensityClass": "active"
-        },
-        {
-          "name": "Suave tras progresivo 2/4",
-          "duration_seconds": 40,
-          "intensity_min": 55,
-          "intensity_max": 70,
-          "intensityClass": "rest"
-        },
-        {
-          "name": "Progresivo relajado 3/4",
-          "duration_seconds": 20,
-          "intensity_min": 100,
-          "intensity_max": 110,
-          "intensityClass": "active"
-        },
-        {
-          "name": "Suave tras progresivo 3/4",
-          "duration_seconds": 40,
-          "intensity_min": 55,
-          "intensity_max": 70,
-          "intensityClass": "rest"
-        },
-        {
-          "name": "Progresivo relajado 4/4",
-          "duration_seconds": 20,
-          "intensity_min": 100,
-          "intensity_max": 110,
-          "intensityClass": "active"
-        },
-        {
-          "name": "Suave tras progresivo 4/4",
-          "duration_seconds": 40,
-          "intensity_min": 55,
-          "intensity_max": 70,
-          "intensityClass": "rest"
-        },
-        {
-          "name": "Vuelta a la calma caminando",
-          "duration_seconds": 300,
-          "intensity_min": 40,
-          "intensity_max": 55,
-          "intensityClass": "coolDown"
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-12-19",
-    "sport": "Run",
-    "title": "Fondo fácil progresivo — semana 7",
-    "duration_minutes": 55,
-    "tss": 40,
-    "description": "55 min exactos: 5 min de calentamiento + 35 min fáciles + 10 min progresivos + 5 min de vuelta a la calma = 55 min. El final progresivo es opcional, solo si te encuentras fresco. Ritmo fácil orientativo 7:10-8:10 min/km, guiado por el test y RPE 2-3/10; no aceleres para cumplirlo.",
-    "structure": {
-      "primaryIntensityMetric": "percentOfThresholdPace",
-      "steps": [
-        {
-          "name": "Calentamiento caminando",
-          "duration_seconds": 300,
-          "intensity_min": 40,
-          "intensity_max": 55,
-          "intensityClass": "warmUp"
-        },
-        {
-          "name": "Carrera fácil conversacional",
-          "duration_seconds": 2100,
-          "intensity_min": 70,
-          "intensity_max": 85,
-          "intensityClass": "active"
-        },
-        {
-          "name": "Final progresivo controlado",
-          "duration_seconds": 600,
-          "intensity_min": 85,
-          "intensity_max": 95,
-          "intensityClass": "active"
-        },
-        {
-          "name": "Vuelta a la calma caminando",
-          "duration_seconds": 300,
-          "intensity_min": 40,
-          "intensity_max": 55,
-          "intensityClass": "coolDown"
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-12-22",
-    "sport": "Run",
-    "title": "Rodaje de descarga — semana 8",
-    "duration_minutes": 30,
-    "tss": 19,
-    "description": "30 min exactos: 5 min de calentamiento + 20 min fáciles + 5 min de vuelta a la calma = 30 min. Semana de descarga: todo fácil, sin series. Ritmo fácil orientativo 7:00-8:00 min/km, guiado por el test y RPE 2-3/10; no aceleres para cumplirlo.",
-    "structure": {
-      "primaryIntensityMetric": "percentOfThresholdPace",
-      "steps": [
-        {
-          "name": "Calentamiento caminando",
-          "duration_seconds": 300,
-          "intensity_min": 40,
-          "intensity_max": 55,
-          "intensityClass": "warmUp"
-        },
-        {
-          "name": "Carrera fácil conversacional",
-          "duration_seconds": 1200,
-          "intensity_min": 70,
-          "intensity_max": 85,
-          "intensityClass": "active"
-        },
-        {
-          "name": "Vuelta a la calma caminando",
-          "duration_seconds": 300,
-          "intensity_min": 40,
-          "intensity_max": 55,
-          "intensityClass": "coolDown"
-        }
-      ]
-    }
-  },
-  {
     "date": "2026-12-23",
     "sport": "Bike",
     "title": "Bicicleta fácil — semana 8",
@@ -2028,10 +2105,10 @@
   {
     "date": "2026-12-26",
     "sport": "Run",
-    "title": "Rodaje de descarga — semana 8",
-    "duration_minutes": 45,
-    "tss": 32,
-    "description": "45 min exactos: 5 min de calentamiento + 35 min fáciles + 5 min de vuelta a la calma = 45 min. Semana de descarga: todo fácil, sin series. Ritmo fácil orientativo 7:10-8:10 min/km, guiado por el test y RPE 2-3/10; no aceleres para cumplirlo.",
+    "title": "Fondo fácil progresivo — semana 8",
+    "duration_minutes": 55,
+    "tss": 40,
+    "description": "55 min exactos: 5 min de calentamiento + 35 min fáciles + 10 min progresivos + 5 min de vuelta a la calma = 55 min. El final progresivo es opcional, solo si te encuentras fresco. Ritmo fácil orientativo 7:10-8:10 min/km, guiado por el test y RPE 2-3/10; no aceleres para cumplirlo.",
     "structure": {
       "primaryIntensityMetric": "percentOfThresholdPace",
       "steps": [
@@ -2047,6 +2124,13 @@
           "duration_seconds": 2100,
           "intensity_min": 70,
           "intensity_max": 85,
+          "intensityClass": "active"
+        },
+        {
+          "name": "Final progresivo controlado",
+          "duration_seconds": 600,
+          "intensity_min": 85,
+          "intensity_max": 95,
           "intensityClass": "active"
         },
         {
