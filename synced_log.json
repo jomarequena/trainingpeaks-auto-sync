@@ -310,5 +310,11 @@
     "title": "Rodaje fácil de reentrada — semana 6",
     "sport": "Run",
     "synced_at": "2026-12-11T21:36:19.386335"
+  },
+  "2026-12-14": {
+    "workout_id": "4108712647",
+    "title": "Rodaje corto regenerativo — semana 7",
+    "sport": "Run",
+    "synced_at": "2026-12-13T19:38:38.014372"
   }
 }
