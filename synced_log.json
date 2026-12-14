@@ -316,5 +316,11 @@
     "title": "Rodaje corto regenerativo — semana 7",
     "sport": "Run",
     "synced_at": "2026-12-13T19:38:38.014372"
+  },
+  "2026-12-15": {
+    "workout_id": "4111135377",
+    "title": "Fartlek 6 x 1 min — semana 7",
+    "sport": "Run",
+    "synced_at": "2026-12-14T21:52:12.106711"
   }
 }
