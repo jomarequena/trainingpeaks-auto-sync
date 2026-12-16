@@ -322,5 +322,11 @@
     "title": "Fartlek 6 x 1 min — semana 7",
     "sport": "Run",
     "synced_at": "2026-12-14T21:52:12.106711"
+  },
+  "2026-12-16": {
+    "workout_id": "4112949071",
+    "title": "Bicicleta fácil — semana 7",
+    "sport": "Bike",
+    "synced_at": "2026-12-16T00:51:00.612578"
   }
 }
