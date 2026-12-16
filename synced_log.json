@@ -328,5 +328,11 @@
     "title": "Bicicleta fácil — semana 7",
     "sport": "Bike",
     "synced_at": "2026-12-16T00:51:00.612578"
+  },
+  "2026-12-17": {
+    "workout_id": "4114232024",
+    "title": "Rodaje aeróbico fácil + progresivos — semana 7",
+    "sport": "Run",
+    "synced_at": "2026-12-16T15:43:07.053096"
   }
 }
