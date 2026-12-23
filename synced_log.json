@@ -352,5 +352,11 @@
     "title": "Bicicleta fácil — semana 8",
     "sport": "Bike",
     "synced_at": "2026-12-22T12:20:18.483042"
+  },
+  "2026-12-24": {
+    "workout_id": "4125956830",
+    "title": "Rodaje de descarga — semana 8",
+    "sport": "Run",
+    "synced_at": "2026-12-23T11:56:07.308858"
   }
 }
