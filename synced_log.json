@@ -370,5 +370,11 @@
     "title": "Rodaje corto regenerativo — semana 9",
     "sport": "Run",
     "synced_at": "2026-12-27T11:31:17.662784"
+  },
+  "2026-12-29": {
+    "workout_id": "4133393812",
+    "title": "Fartlek pirámide 1-2-3-2-1 min — semana 9",
+    "sport": "Run",
+    "synced_at": "2026-12-28T13:48:18.798748"
   }
 }
