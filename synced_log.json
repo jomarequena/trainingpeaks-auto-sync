@@ -382,5 +382,11 @@
     "title": "Bicicleta fácil — semana 9",
     "sport": "Bike",
     "synced_at": "2026-12-29T13:13:03.739200"
+  },
+  "2026-12-31": {
+    "workout_id": "4136812997",
+    "title": "Rodaje aeróbico fácil + progresivos — semana 9",
+    "sport": "Run",
+    "synced_at": "2026-12-30T12:26:27.832744"
   }
 }
